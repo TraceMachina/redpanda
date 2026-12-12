@@ -51,7 +51,7 @@ setup(
         "pyarrow",
         "pandas",
         "pyparsing>=3.1.0",
-        "thrift==0.20.0",
+        "thrift==0.24.0",
         "thrift-sasl==0.4.3",
         "pyhive==0.7.0",
         "python-snappy==0.7.3",
